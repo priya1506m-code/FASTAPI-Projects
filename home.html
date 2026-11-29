@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <title>good</title>
+    <head>
+        <h1> Back to the roots</h1>
+    </head>
+    <body>
+        <h1>Back to roots</h1>
+        {% for post in posts %}
+            <h2>{{ post }}</h2>
+        {% endfor %}
+        <p>jk , list is fun and good</p>
+        {% if age >= 18 %}
+          <h2>You are an adult</h2>
+        {% else %}
+           <h2>You are an child</h2>
+        {% endif %}
+    </body>
+</html>

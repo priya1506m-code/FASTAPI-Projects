@@ -6,3 +6,5 @@ Context : explored about JINJA2 templates and the conditions to pass the data th
 Day - 3 of learning fastapi:
 context:learned,worked on path paramters.
 Day - 4 : Learned pydantic schemas and implemented the code and validated the request too.
+Day - 5 : Learned the remaining pydantic  concepts, query parameters, http methods and error validation and also started to build an employee api management system(CRUD)
+

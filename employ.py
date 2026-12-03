@@ -39,6 +39,26 @@ def get_employ(employee_id: int):
     status_code=404,
     detail="Employee not found"
 )
+@app.put("/employees/{employee_id}")
+def update_employee(employee_id : int,emp : EmployeeUpdate):
+    for e in emps:
+        if e["id"] == employee_id:
+
+            e["name"] = emp.name
+            e["salary"] = emp.salary
+            e["dept"] = emp.dept
+
+            return {
+                "msg": "Employee updated successfully",
+                "employee": e
+            }
+
+    raise HTTPException(
+        status_code=404,
+        detail="Employee not found"
+    )
+
+    
 
 
 
